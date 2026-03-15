@@ -2,7 +2,7 @@ export default function Home() {
   return (
     <>
       <div className="bg-amber-50">
-        <p>hello</p>
+        <p>darkmodeApp</p>
       </div>
     </>
   );
